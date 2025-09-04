@@ -1,0 +1,154 @@
+body{
+    background-color: #212529;
+    color :#FFF;
+    font-family: 'Roboto', sans-serif;
+}
+*{
+    font-size:62.5%;
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+navbar a{
+    text-decoration: none;
+    color: #FFF;
+    font-size: 3.2rem;
+
+    transition: color 0.2s;
+}
+navbar a:hover{
+    color: #007bff;
+}
+navbar {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 3.2rem 24rem;
+}
+.gallery__container{
+    max-width:84rem;
+    display:flex;
+    flex-wrap: wrap;
+    gap: 2.4rem;
+
+    margin:0 auto;
+}
+.image__container{
+    width:fit-content;
+}
+.image__container label{
+    font-size:1.6rem;
+}
+.gallery__container img {
+    width:200px;
+    height:125px;
+}
+.gallery__author{
+    font-size:1.6rem;
+    letter-spacing: 0.1rem;
+}
+.gallery__title{
+    font-size:2.4rem;
+    letter-spacing: 0.2rem;
+}
+.upload__form{
+    margin:0 auto;
+    display:flex;
+    flex-direction: column;
+    gap:1.6rem;
+    font-size:3.2rem;
+    background-color: white;
+    color:black;
+    padding: 2.4rem;
+    border-radius: 1.6rem;
+    width:80rem;
+}
+.error__msg{
+    padding:1.6rem;
+    font-size:2.4rem;
+    font-weight: bold;
+    color:red;
+}
+.success__msg{
+    padding:1.6rem;
+    font-size:2.4rem;
+    font-weight: bold;
+    color:limegreen;
+}
+.original__image{
+    justify-content: center;
+    align-items: center;
+    padding:8rem;
+    display:flex;
+
+}
+.pagination__container
+{
+
+    max-width:84rem;
+    display:flex;
+    gap: 2.4rem;
+
+    margin:0 auto;
+    margin-top:3.2rem;
+}
+.pagination__container a{
+    text-decoration: none;
+    color: #FFF;
+    font-size: 2.4rem;
+}
+.login-form__container
+{
+    max-width:84rem;
+    margin:0 auto;
+    background-color: white;
+    padding: 2.4rem;
+    border-radius: 0.8rem;
+    color:#222;
+}
+.login-form__container h1{
+    font-size:4rem;
+    text-align: center;
+    letter-spacing: 0.2rem;
+    padding:1.6rem;
+}
+.login-form__container form{
+    display:flex;
+    flex-direction: column;
+    gap:1.6rem;
+}
+.login-form__container input {
+    padding:1.6rem;
+    border-radius: 1.6rem;
+    border:none;
+    font-size:2.4rem;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.2);
+}
+.favourite__form{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+.favourite__btn{
+    font-size:2.4rem;
+    padding:1.6rem;
+    border-radius: 1.6rem;
+    border:none;
+    background-color: #007bff;
+    color:#FFF;
+    cursor: pointer;
+    margin: 0 auto;
+    text-align: center;
+    margin-top:2.4rem;
+}
+.favourite__title{
+    font-size:4rem;
+    text-align: center;
+}
+.favorites__container p
+{
+    font-size:2.4rem;
+    text-align: center;
+    padding:1.6rem;
+}
